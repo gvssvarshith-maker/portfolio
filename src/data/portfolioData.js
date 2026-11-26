@@ -7,7 +7,7 @@ export const personalInfo = {
   phone: "+91 7671991389",
   email: "g.v.s.s.varshith@gmail.com",
   linkedin: "https://www.linkedin.com/in/gvss-varshith",
-  github: "https://github.com",
+  github: "https://github.com/gvssvarshith-maker",
   instagram: "https://instagram.com",
   credlyAws: "https://www.credly.com/badges/f0e32d95-84f4-4d6f-9969-669e9acb6179/public_url",
   additionalCert: "https://drive.google.com/file/d/1natYJjpJ2pvAZe4OiWz_TWzz73XLV-MS/view",
